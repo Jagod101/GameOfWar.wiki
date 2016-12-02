@@ -1,8 +1,8 @@
 # Useful Git Commands and Git Bash
 
 ### Git Bash Download and Setup
-*[Install Git Bash](https://git-scm.com/downloads)
-*During Setup, change option to use Windows Command Prompt to Git Bash's own tool
+* [Install Git Bash](https://git-scm.com/downloads)
+* During Setup, change option to use Windows Command Prompt to Git Bash's own tool
 
 ### Cloning a repository
 * `git clone <insert url>` allows the user to clone the contents of the Github repository to their local machine
